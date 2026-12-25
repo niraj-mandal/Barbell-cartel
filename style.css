@@ -235,3 +235,5 @@ address{font-style:normal;font-weight:500;letter-spacing:-.02em;font-size:clamp(
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important}
 }
+/* Phones get hero images cut to the middle 60% of the scene, so they download less */
+@media (max-aspect-ratio:3/4){.photo,.front{left:30%;width:60%}}
