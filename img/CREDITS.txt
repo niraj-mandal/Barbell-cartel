@@ -1,0 +1,8 @@
+All photos are from the Barbell Cartel Gym Google listing and its reviews. Get the gym's permission before launch.
+
+hero, hero-front, room, wings, cali, tour-handles   the listing's own gallery
+power, weights, tour-dumbbells, tour-machines  review by Anupkumar Naik
+cardio, tour-view, roof                        review by Saketha Potlapalli
+tour-sign, tour-rack                           review by Joshua
+hero-front.webp is the barbells and leaves cut out of hero.webp.
+Files ending in -s are smaller copies.
